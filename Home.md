@@ -1,1 +1,1 @@
-Welcome to the am-thuc wiki!
+Chào mừng các bạn đên với chuyên mực ẨM THỰC của chúng tôi, tại đây tôi đang tải danh sách các bài viết hay trên trang về ẩm thực Việt, bao gồm các món ăn chay, món mặn, món đãi tiệc, món ăn bình dân, cao sơn hải vị,... Tất cả đều có, ngoài ra còn có những bí quyết nấu nướng tuyệt vời cùng với những mẹo vặt, kiến trúc bếp. Hãy cùng theo dõi chúng tôi nhé!
